@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="portal-shell">
+      <header class="topbar">
+        <div class="topbar-inner page-topbar"><div class="page-title"><a class="back-link" href="index.html" aria-label="Back to dashboard">‹</a><h1>Events</h1></div></div>
+      </header>
+
+      <main class="portal-content event-page-content">
+        <section class="quick-links-card event-menu-card">
+          <div class="quick-links-title">EVENTS</div>
+          <div class="event-option-grid">
+            <a class="event-option" href="#" data-login-trigger><span class="quick-icon green-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14v14H5z"/><path d="M8 3v6M16 3v6M5 11h14M8 15h8M8 18h5"/><path d="M16 15v5M13.5 17.5h5"/></svg></span><strong>Update Event</strong><small>Create and publish a college event</small><span class="option-arrow">›</span></a>
+            <a class="event-option" href="#" data-message="College events selected"><span class="quick-icon event-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14v14H5z"/><path d="M8 3v6M16 3v6M5 11h14M8 15h8M8 18h5"/></svg></span><strong>View Events</strong><small>See all college events and activities</small><span class="option-arrow">›</span></a>
+          </div>
+        </section>
+      </main>
+
+      <div class="login-overlay" id="login-modal" hidden>
+        <section class="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+          <button class="modal-close" type="button" aria-label="Close login" data-close-login>×</button>
+          <div class="college-logo"><img class="college-logo-image" src="amc-logo.png" alt="The American College Madurai logo" /></div>
+          <h2 id="login-title">Enter Department Login</h2>
+          <form id="department-login-form">
+            <label for="department-id">Department ID</label>
+            <input id="department-id" name="departmentId" type="text" placeholder="Enter department ID" autocomplete="username" required />
+            <label for="department-password">Password</label>
+            <span class="password-field"><input id="department-password" name="password" type="password" placeholder="Enter password" autocomplete="current-password" required /><button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">👁</button></span>
+            <button class="continue-button" type="submit">Continue</button>
+            <p class="login-error" id="login-error" role="alert"></p>
+          </form>
+        </section>
+      </div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
